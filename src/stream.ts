@@ -1,8 +1,7 @@
 import { askHaiku } from './streamClaude.ts';
 
 const prompt = "Summarize the first Matrix movie";
-const reply = await askHaiku(prompt);
-console.log(reply);
+await askHaiku(prompt);
 
 async function AskGeminiAQuestion(prompt: string) {
     const start =  performance.now();
